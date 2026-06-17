@@ -1,0 +1,10 @@
+.DS_Store
+.vscode/
+__pycache__/
+*.pyc
+*.h5
+*.log
+*.pdf
+*.png
+*/logs/
+*/data/
